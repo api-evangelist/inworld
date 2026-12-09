@@ -72,7 +72,7 @@ Inworld AI provides voice and conversational AI building blocks for games and in
 
 Everything profiled for Inworld AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/inworld/](https://apis.io/providers/inworld/)** — or go straight to one of the APIs or properties below.
 
-### APIs (10)
+### APIs (11)
 
 - [Inworld Text-to-Speech API](https://apis.io/apis/inworld/tts/) — TTS-2 and TTS-1.5 (Max/Mini) models for character voice synthesis. Priced per 1M characters with plan-tier discounts.
 - [Inworld Speech-to-Text API](https://apis.io/apis/inworld/stt/) — Multi-provider transcription API priced at $0.35/hour standard rate.
@@ -84,6 +84,7 @@ Everything profiled for Inworld AI is published on APIs.io rather than in this r
 - [Inworld AI STT API](https://apis.io/apis/inworld/inworld-stt-api/) — Speech-to-Text transcription
 - [Inworld AI TTS API](https://apis.io/apis/inworld/inworld-tts-api/) — Text-to-Speech synthesis
 - [Inworld AI Voices API](https://apis.io/apis/inworld/inworld-voices-api/) — Voice catalog and custom voice management
+- [Inworld Public API](https://apis.io/apis/inworld/public-openapi/) — Primary public API surface covering Text-to-Speech, Speech-to-Text, Realtime speech-to-speech, and LLM routing.
 
 ### Published properties
 
@@ -93,7 +94,22 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Inworld Agentic Access](https://apis.io/agentic-access/inworld/inworld-agentic-access/)
+- [Inworld AI Agentic Access](https://apis.io/agentic-access/inworld/inworld-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [Router](https://apis.io/schemas/inworld/inworld-router/)
+- [SynthesizeRequest](https://apis.io/schemas/inworld/inworld-synthesize-request/)
+- [SynthesizeResponse](https://apis.io/schemas/inworld/inworld-synthesize-response/)
+- [Voice](https://apis.io/schemas/inworld/inworld-voice/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Inworld Context](https://apis.io/jsonld/inworld/inworld-context/)
 
 #### Collections (7)
 
@@ -107,31 +123,38 @@ Postman and Open Collection request collections.
 - [Inworld AI Models TTS API](https://apis.io/collections/inworld/open-inworld-tts-api/)
 - [Inworld AI Models Voices API](https://apis.io/collections/inworld/open-inworld-voices-api/)
 
-#### Security (3)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Inworld AI API Rules](https://apis.io/rules/inworld/inworld-rules/)
+
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Inworld Authentication](https://apis.io/security/inworld/inworld-authentication/)
-- [Inworld Domain Security](https://apis.io/security/inworld/inworld-domain-security/)
-- [Inworld Trust Center](https://apis.io/security/inworld/inworld-trust-center/)
+- [Inworld AI Authentication](https://apis.io/security/inworld/inworld-authentication/)
+- [Inworld AI Domain Security](https://apis.io/security/inworld/inworld-domain-security/)
+- [Inworld AI Trust Center](https://apis.io/security/inworld/inworld-trust-center/)
+- [Inworld AI Vulnerability Disclosure](https://apis.io/security/inworld/inworld-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Inworld Plans Pricing](https://apis.io/plans/inworld/inworld-plans-pricing/)
+- [Inworld AI Plans Pricing](https://apis.io/plans/inworld/inworld-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Inworld Rate Limits](https://apis.io/rate-limits/inworld/inworld-rate-limits/)
+- [Inworld AI Rate Limits](https://apis.io/rate-limits/inworld/inworld-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Inworld Finops](https://apis.io/finops/inworld/inworld-finops/)
+- [Inworld AI Finops](https://apis.io/finops/inworld/inworld-finops/)
 
 ## Where to find this API
 
@@ -139,23 +162,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://inworld.ai/)
 - [Documentation](https://docs.inworld.ai/)
+- [Getting started](https://docs.inworld.ai/quickstart-tts)
+- [API reference](https://docs.inworld.ai/api-reference/introduction)
+- [Pricing](https://inworld.ai/pricing)
+- [Support](https://docs.inworld.ai/portal/support)
 - [Blog](https://inworld.ai/blog)
+- [Security](https://inworld.ai/security)
+- [Compliance](https://inworld.ai/security)
+- [Terms of service](https://inworld.ai/terms)
+- [Privacy policy](https://inworld.ai/privacy)
 - [GitHub](https://github.com/inworld-ai)
+- [Status](https://status.inworld.ai/)
 
 ## API Evangelist rating
 
-**Kin Score 29.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 32.2** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 48.4 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 55.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 26.3 |
+| Access clarity | 25.5 |
 
-**Agent readiness 21.9** — agent-aware
+**Agent readiness 29.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -165,21 +197,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | flavored (partial credit) |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.5** — AI & Biometrics
+**Regulatory alignment 10.0** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/inworld/](https://apis.io/providers/inworld/).
 
