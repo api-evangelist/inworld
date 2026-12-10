@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Inworld AI provides voice and conversational AI building blocks for games and interactive media. Public APIs cover Text-to-Speech, Speech-to-Text, a Realtime speech-to-speech API, and an LLM Router that fronts 220+ third-party models with unified billing.
+Inworld AI delivers advanced voice and conversational AI building blocks designed for games, interactive media, and consumer applications. Their platform offers a suite of public APIs including Text-to-Speech, Speech-to-Text, a low‑latency Realtime speech‑to‑speech API, and an LLM Router that provides unified access to over 220 third‑party large language models. Inworld focuses on expressive, real‑time voice generation and transcription, enabling developers to create immersive, AI‑driven characters and experiences across a variety of domains.
 
 **Areas:** Artificial Intelligence · Voice · Characters · Games · Conversational AI · A2A
 
@@ -165,6 +165,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://docs.inworld.ai/quickstart-tts)
 - [API reference](https://docs.inworld.ai/api-reference/introduction)
 - [Pricing](https://inworld.ai/pricing)
+- [Sign up](https://platform.inworld.ai/signup)
 - [Support](https://docs.inworld.ai/portal/support)
 - [Blog](https://inworld.ai/blog)
 - [Security](https://inworld.ai/security)
